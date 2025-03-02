@@ -1,4 +1,4 @@
-### Evidencias de la herramienta SonarQube:
+### Evidencias SonarQube:
 1. Número de Lenguajes: 36: https://www.sonarsource.com/lp/knowledge/languages/
 2. Integración con repositorios : https://docs.sonarsource.com/sonarqube-cloud/advanced-setup/monorepo-support/
 3. Tipos de herramienta:
